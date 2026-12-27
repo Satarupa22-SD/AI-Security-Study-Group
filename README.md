@@ -1,12 +1,13 @@
 # AI-Security-Study-Group
 Meeting slots
-- Every Saturday, 12:30 to 14:00 UTC
+- Every Saturday, 16:00 to 17:30 UTC
 - Every Sunday, 09:00 to 10:30 UTC
 
 Google Meet joining info
-- Video call link: https://meet.google.com/tdp-ryon-oep
+- Saturday meeting link: meet.google.com/spp-fpkn-ahc
+- Sunday Meeting link: https://meet.google.com/tdp-ryon-oep
 
-Connect with us on [Discord](https://discord.gg/BtbRf8QWW)
+Connect with us on [Discord](https://discord.gg/ePTBSAsWT)
 New participants are always welcome; please feel free to join the server and ask any questions or join the meetings directly :).
 The discussions in the meeting will follow the itinerary below. 
 
